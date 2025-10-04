@@ -30,7 +30,7 @@ export const Agence = () => {
         gsap.to(imageDivRef.current,{
           scrollTrigger:{
             trigger:imageDivRef.current,
-            markers:true,
+            // markers:true,
             start:"top 22%",
             end:"top -140%",
             scrub:true,
