@@ -22,7 +22,7 @@ function App() {
 
       
 
-        <Navbar/>
+        {/* <Navbar/> */}
         <FullScreenNav/>
         {/* <Routes>
           <Route path='/' element={<Home />} />
